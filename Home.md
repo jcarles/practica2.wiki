@@ -12,12 +12,15 @@ Aquesta activitat ha estat realitzada de manera individual per **Joan Carles Bad
 
 ## Fitxers del codi font
 
+El codi font es troba en R en un fitxer de tipus R MarkDown en el que hi ha integrat explicacions, el codi font i l'execució de cada fragment i les interpretacions dels resultats:
+
 practica2_R.Rmd
 
 ## Fitxers resultants
 
-En format pdf: practica2_R.pdf
-En format html: practica2_R.html
+El resultat de l'execució del fitxer es troba en format PDF i HTML en els següents fitxers:  
+En format pdf: practica2_R.pdf. 
+En format html: practica2_R.html. 
 
 ## Fitxer csv:
 https://github.com/jcarles/practica2/train.csv
