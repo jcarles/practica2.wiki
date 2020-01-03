@@ -23,7 +23,7 @@ En format pdf: practica2_R.pdf.
 En format html: practica2_R.html. 
 
 ## Fitxer csv:
-https://github.com/jcarles/practica2/train.csv
+https://github.com/jcarles/practica2/train.csv. 
 https://github.com/jcarles/practica2/test.csv
 
 
