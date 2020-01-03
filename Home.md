@@ -19,7 +19,7 @@ practica2_R.Rmd
 ## Fitxers resultants
 
 El resultat de l'execució del fitxer es troba en format PDF i HTML en els següents fitxers:  
-En format pdf: practica2_R.pdf. 
+En format pdf: practica2_R.pdf
 En format html: practica2_R.html. 
 
 ## Fitxer csv:
