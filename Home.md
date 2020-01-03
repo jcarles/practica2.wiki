@@ -14,6 +14,11 @@ Aquesta activitat ha estat realitzada de manera individual per **Joan Carles Bad
 
 practica2_R.Rmd
 
+## Fitxers resultants
+
+En format pdf: practica2_R.pdf
+En format html: practica2_R.html
+
 ## Fitxer csv:
 https://github.com/jcarles/practica2/train.csv
 https://github.com/jcarles/practica2/test.csv
